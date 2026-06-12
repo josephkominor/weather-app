@@ -1,0 +1,89 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #0A0F1E;
+    color: #E8EDF5;
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container{
+    text-align: center;
+    width: 100%;
+    max-width: 480px;
+    padding: 20px;
+}
+
+h1{
+    font-size: 2rem;
+    color: #4F8EF7;
+    margin-bottom: 28px;
+}
+
+.search-box{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 32px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 12px 18px;
+border-radius: 8px;
+border: 1px solid rgba(79, 142, 247, 0.3);
+background: #111827;
+color: #E8EDF5;
+font-size: 1rem;
+outline: none;
+}
+.search-box button {
+    padding: 12px 22px;
+    background: #4F8EF7;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+
+}
+
+.weather-card {
+    background: #111827;
+    border: 1px solid rgba(79, 142, 247, 0.2);
+    border-radius: 16px;
+    padding: 36px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+}
+
+#city-name {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #E8EDF5;
+    }
+
+#temperature {
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: #4F8EF7;
+}
+#condition{
+    font-size: 1.1rem;
+    color: #7A88A8;
+    text-transform: capitalize;
+}
+
+#humidity , #wind {
+    font-size: 0.95rem;
+    color: #7A88A8;
+}
